@@ -5,7 +5,7 @@ Sample Android Application with 3 Activities; main activity showing a list of st
 Refer to the following guides as a reference for the code.  
 
 
-[Development Guide: Enviorment Setup, Basics for coding, Setting up Android Emulator, Setting up DB](https://github.com/trsiddiqui/StudentRecordKeeper/blob/master/Android%20Basic%20Development%20Guide.pdf)  
+[Development Guide: Enviorment Setup, Basics for coding, Setting up Android Emulator, Setting up DB and Setting up Automated UI Testing using Robotium](https://github.com/trsiddiqui/StudentRecordKeeper/blob/master/Android%20Basic%20Development%20Guide.pdf)  
 
 
 [Class Presentation (Getting Started)](https://github.com/trsiddiqui/StudentRecordKeeper/blob/master/AndroidClassTutorial.pptx)  
